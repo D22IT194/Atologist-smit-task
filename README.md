@@ -8,10 +8,10 @@ Below are screenshots placed in the project's public/ folder. Add or replace ima
 ![Tablet view](public/tablet.png)
 *Tablet layout*
 
-![Mobile view](public/Mobile.png)
+![Mobile view](public/mobile.png)
 *Mobile layout*
 
-![Responsive states](public/Resposnive.png)
+![Responsive states](public/Responsive.png)
 *Responsive behavior overview*
 
 ![Original design / Figma](public/orignal.png)
